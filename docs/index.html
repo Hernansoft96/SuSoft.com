@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -28,56 +29,59 @@
             <a href="#contacto">Contacto</a>
         </nav>
 
-<div class="header-actions">
+        <div class="header-actions">
 
-    <button type="button" class="login-button" id="login-button">
-        Iniciar sesión
-    </button>
-
-    <button type="button" class="register-button" id="register-button">
-        Crear cuenta
-    </button>
-
-    <!-- MENÚ DEL USUARIO -->
-    <div class="user-menu" id="user-menu" hidden>
-
-        <button
-            type="button"
-            class="user-menu-button"
-            id="user-menu-button"
-            aria-expanded="false"
-            aria-controls="user-dropdown"
-        >
-            <span class="user-avatar">👤</span>
-            <span id="user-name">Mi cuenta</span>
-            <span>⌄</span>
-        </button>
-
-        <div class="user-dropdown" id="user-dropdown" hidden>
-
-            <p class="user-dropdown-title">Mi cuenta</p>
-
-            <button type="button" id="profile-button">
-                👤 Mi perfil
+            <button type="button" class="login-button" id="login-button">
+                Iniciar sesión
             </button>
 
-            <button type="button" id="orders-button">
-                📦 Mis pedidos
+            <button type="button" class="register-button" id="register-button">
+                Crear cuenta
             </button>
 
-            <button type="button" id="logout-button" class="logout-button">
-                ↪ Cerrar sesión
+            <div class="user-menu" id="user-menu" hidden>
+
+                <button
+                    type="button"
+                    class="user-menu-button"
+                    id="user-menu-button"
+                    aria-expanded="false"
+                    aria-controls="user-dropdown"
+                >
+                    <span class="user-avatar">👤</span>
+                    <span id="user-name">Mi cuenta</span>
+                    <span>⌄</span>
+                </button>
+
+                <div class="user-dropdown" id="user-dropdown" hidden>
+
+                    <p class="user-dropdown-title">Mi cuenta</p>
+
+                    <button type="button" id="profile-button">
+                        👤 Mi perfil
+                    </button>
+
+                    <button type="button" id="orders-button">
+                        📦 Mis pedidos
+                    </button>
+
+                    <button type="button" id="admin-button" hidden>
+                        ⚙️ Administración
+                    </button>
+
+                    <button type="button" id="logout-button" class="logout-button">
+                        ↪ Cerrar sesión
+                    </button>
+
+                </div>
+
+            </div>
+
+            <button type="button" class="cart-button" id="cart-button" aria-label="Ver carrito">
+                🛒 Mi carrito <span id="cart-count">0</span>
             </button>
 
         </div>
-
-    </div>
-
-    <button type="button" class="cart-button" id="cart-button" aria-label="Ver carrito">
-        🛒 Mi carrito <span id="cart-count">0</span>
-    </button>
-
-</div>   
 
     </header>
 
@@ -207,19 +211,19 @@
                 </button>
 
                 <button type="button" class="category" data-category="Accesorios">
-                     Accesorios
+                    Accesorios
                 </button>
 
                 <button type="button" class="category" data-category="Componentes">
-                     Componentes
+                    Componentes
                 </button>
 
                 <button type="button" class="category" data-category="Almacenamiento">
-                     Almacenamiento
+                    Almacenamiento
                 </button>
 
                 <button type="button" class="category" data-category="Periféricos">
-                     Periféricos
+                    Periféricos
                 </button>
 
             </div>
@@ -228,9 +232,7 @@
                 <p class="loading">Cargando catálogo...</p>
             </div>
 
-            <p class="catalog-note">
-                
-            </p>
+            <p class="catalog-note"></p>
 
         </section>
 
@@ -259,7 +261,7 @@
                     <div class="service-icon">💿</div>
                     <h3>Sistema operativo y software</h3>
                     <p>
-                        Actualizacion para tu computador 
+                        Actualizacion para tu computador
                         instalación y configuración
                         de software compatible.
                     </p>
@@ -293,13 +295,13 @@
             </div>
 
             <a
-    class="btn btn-light"
-    href="https://wa.me/573107806244?text=%F0%9F%91%8B%20%C2%A1Hola!%20Te%20damos%20la%20bienvenida%20a%20SuSoft.com%20%F0%9F%92%9A%0A%0AGracias%20por%20comunicarte%20con%20nosotros.%20Estamos%20aqui%20para%20ayudarte%20con%20tus%20necesidades%20tecnologicas.%0A%0A%C2%BFEn%20que%20podemos%20ayudarte%20hoy%3F"
-    target="_blank"
-    rel="noopener noreferrer"
->
-    📲 Contactar por WhatsApp
-</a>
+                class="btn btn-light"
+                href="https://wa.me/573107806244?text=%F0%9F%91%8B%20%C2%A1Hola!%20Te%20damos%20la%20bienvenida%20a%20SuSoft.com%20%F0%9F%92%9A%0A%0AGracias%20por%20comunicarte%20con%20nosotros.%20Estamos%20aqui%20para%20ayudarte%20con%20tus%20necesidades%20tecnologicas.%0A%0A%C2%BFEn%20que%20podemos%20ayudarte%20hoy%3F"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                📲 Contactar por WhatsApp
+            </a>
 
         </section>
 
@@ -354,7 +356,7 @@
     <!-- MENSAJES -->
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <!-- VENTANA DE INICIO DE SESIÓN -->
+    <!-- INICIO DE SESIÓN -->
     <dialog class="auth-dialog" id="login-dialog">
 
         <div class="auth-header">
@@ -405,74 +407,73 @@
 
     </dialog>
 
+    <!-- MI PERFIL -->
+    <dialog class="auth-dialog" id="profile-dialog">
 
-<!-- VENTANA DE MI PERFIL -->
-<dialog class="auth-dialog" id="profile-dialog">
+        <div class="auth-header">
+            <div>
+                <span class="eyebrow">TU CUENTA</span>
+                <h2>Mi perfil</h2>
+                <p>Consulta tu información personal en SuSoft.com.</p>
+            </div>
 
-    <div class="auth-header">
-        <div>
-            <span class="eyebrow">TU CUENTA</span>
-            <h2>Mi perfil</h2>
-            <p>Consulta tu información personal en SuSoft.com.</p>
+            <button
+                type="button"
+                class="close-button"
+                id="close-profile"
+                aria-label="Cerrar"
+            >
+                ✕
+            </button>
         </div>
 
-        <button
-            type="button"
-            class="close-button"
-            id="close-profile"
-            aria-label="Cerrar"
-        >
-            ✕
-        </button>
-    </div>
+        <div class="auth-form">
 
-    <div class="auth-form">
+            <label>Nombre completo</label>
+            <p id="profile-name">Cargando...</p>
 
-        <label>Nombre completo</label>
-        <p id="profile-name">Cargando...</p>
+            <label>Correo electrónico</label>
+            <p id="profile-email">Cargando...</p>
 
-        <label>Correo electrónico</label>
-        <p id="profile-email">Cargando...</p>
+            <label>Fecha de registro</label>
+            <p id="profile-date">Cargando...</p>
 
-        <label>Fecha de registro</label>
-        <p id="profile-date">Cargando...</p>
-
-    </div>
-
-</dialog>
-
-<!-- VENTANA MIS PEDIDOS -->
-<dialog class="profile-dialog" id="orders-dialog">
-
-    <div class="dialog-header">
-
-        <div>
-            <span class="eyebrow">TU HISTORIAL</span>
-            <h2>Mis pedidos 📦</h2>
         </div>
 
-        <button
-            type="button"
-            class="close-button"
-            id="close-orders"
-            aria-label="Cerrar pedidos"
-        >
-            ✕
-        </button>
+    </dialog>
 
-    </div>
+    <!-- MIS PEDIDOS -->
+    <dialog class="profile-dialog" id="orders-dialog">
 
-    <div id="orders-list" class="orders-list">
+        <div class="dialog-header">
 
-        <div class="empty-results">
-            <p>Cargando tus pedidos...</p>
+            <div>
+                <span class="eyebrow">TU HISTORIAL</span>
+                <h2>Mis pedidos 📦</h2>
+            </div>
+
+            <button
+                type="button"
+                class="close-button"
+                id="close-orders"
+                aria-label="Cerrar pedidos"
+            >
+                ✕
+            </button>
+
         </div>
 
-    </div>
+        <div id="orders-list" class="orders-list">
 
-</dialog>
+            <div class="empty-results">
+                <p>Cargando tus pedidos...</p>
+            </div>
 
-    <!-- VENTANA DE REGISTRO -->
+        </div>
+
+    </dialog>
+
+    <!-- REGISTRO -->
     <dialog class="auth-dialog" id="register-dialog">
 
         <div class="auth-header">
@@ -543,7 +544,7 @@
 
     </dialog>
 
-    <!-- VENTANA DEL CARRITO -->
+    <!-- CARRITO -->
     <dialog class="cart-dialog" id="cart-dialog">
 
         <div class="dialog-header">
@@ -566,14 +567,133 @@
             <strong id="cart-total">$0</strong>
         </div>
 
-       
-    <button type="button" class="checkout-button" id="confirm-order">
-    Confirmar pedido
-    </button>
+        <button type="button" class="checkout-button" id="confirm-order">
+            Confirmar pedido
+        </button>
 
-    <p class="cart-disclaimer">
-    Tu pedido quedará registrado en tu cuenta de SuSoft.com.
-    </p>
+        <p class="cart-disclaimer">
+            Tu pedido quedará registrado en tu cuenta de SuSoft.com.
+        </p>
+
+    </dialog>
+
+    <!-- PANEL DE ADMINISTRACIÓN -->
+    <dialog class="profile-dialog admin-dialog" id="admin-dialog">
+
+        <div class="dialog-header">
+
+            <div>
+                <span class="eyebrow">GESTIÓN DE LA TIENDA</span>
+                <h2>Administración ⚙️</h2>
+                <p>Administra el catálogo y las existencias de SuSoft.com.</p>
+            </div>
+
+            <button
+                type="button"
+                class="close-button"
+                id="close-admin"
+                aria-label="Cerrar administración"
+            >
+                ✕
+            </button>
+
+        </div>
+
+        <section class="admin-form-section">
+
+            <h3 id="admin-form-title">Registrar producto</h3>
+
+            <form id="admin-product-form" class="auth-form">
+
+                <input type="hidden" id="admin-product-id">
+
+                <label for="admin-product-name">Nombre del producto</label>
+                <input
+                    type="text"
+                    id="admin-product-name"
+                    placeholder="Ej. Mouse gamer"
+                    minlength="2"
+                    required
+                >
+
+                <label for="admin-product-description">Descripción</label>
+                <textarea
+                    id="admin-product-description"
+                    placeholder="Describe las características del producto"
+                    rows="3"
+                    required
+                ></textarea>
+
+                <label for="admin-product-price">Precio (COP)</label>
+                <input
+                    type="number"
+                    id="admin-product-price"
+                    placeholder="Ej. 74900"
+                    min="0"
+                    step="1"
+                    required
+                >
+
+                <label for="admin-product-category">Categoría</label>
+                <select id="admin-product-category" required>
+                    <option value="">Selecciona una categoría</option>
+                    <option value="Accesorios">Accesorios</option>
+                    <option value="Componentes">Componentes</option>
+                    <option value="Almacenamiento">Almacenamiento</option>
+                    <option value="Perifericos">Periféricos</option>
+                </select>
+
+                <label for="admin-product-image">Ruta de imagen</label>
+                <input
+                    type="text"
+                    id="admin-product-image"
+                    placeholder="img/productos/mouse gamer.png"
+                >
+
+                <label for="admin-product-stock">Existencias</label>
+                <input
+                    type="number"
+                    id="admin-product-stock"
+                    placeholder="Ej. 10"
+                    min="0"
+                    step="1"
+                    required
+                >
+
+                <div class="admin-form-actions">
+
+                    <button type="submit" class="auth-submit" id="admin-save-button">
+                        Guardar producto
+                    </button>
+
+                    <button type="button" class="category" id="admin-cancel-edit" hidden>
+                        Cancelar edición
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+        <section class="admin-products-section">
+
+            <div class="admin-products-heading">
+                <div>
+                    <h3>Productos registrados</h3>
+                    <p>Consulta y modifica los productos de tu catálogo.</p>
+                </div>
+
+                <button type="button" class="category" id="admin-refresh-button">
+                    ↻ Actualizar
+                </button>
+            </div>
+
+            <div id="admin-products-list" class="admin-products-list">
+                <p class="loading">Cargando productos...</p>
+            </div>
+
+        </section>
 
     </dialog>
 
