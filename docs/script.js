@@ -3,7 +3,7 @@
 // CONFIGURACIÓN GENERAL
 // ======================================
 
-const API_URL = "http://localhost:3000/api";
+const API_URL = "https://susoft-backend.onrender.com/api";
 const API_AUTH = `${API_URL}/auth`;
 const API_PRODUCTOS = `${API_URL}/productos`;
 const API_PEDIDOS = `${API_URL}/pedidos`;

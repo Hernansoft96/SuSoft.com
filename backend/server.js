@@ -10,7 +10,11 @@ const orderRoutes = require("./routes/orderRoutes");
 const app = express();
 
 // Middlewares
-app.use(cors());
+app.use(cors({
+    origin: [
+        "https://hernansoft96.github.io"
+    ]
+}));
 app.use(express.json());
 // Rutas de productos
 app.use("/api/productos", productRoutes);
